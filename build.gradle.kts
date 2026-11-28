@@ -2,7 +2,7 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
     java
-    kotlin("jvm") version "2.1.21"
+    kotlin("jvm") version "2.4.21"
 }
 
 group = "com.example"
@@ -13,7 +13,6 @@ repositories {
 }
 
 dependencies {
-    implementation(kotlin("stdlib-jdk8"))
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
     implementation("com.fasterxml.jackson.core:jackson-annotations:2.23")
 }
